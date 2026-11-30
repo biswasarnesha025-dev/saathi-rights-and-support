@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Saathi rules
+- All user-visible text lives in src/lib/saathi-content.ts as {hi, hg, en} records; why: language switch must update every screen instantly.
+- Session state is in-memory React state only (no storage, no backend); why: privacy guarantee — Quick Exit/Clear Session must wipe everything.
+- Every Home entry (voice/type/tap) passes through Step 1 (who) and Step 2 (safety) before results, keeping parsed category/district; why: safety check must never be skipped.
+- Helplines 112/181/1098/15100/108 are labelled "Verified Govt Helpline"; district facilities are labelled "Prototype Data"; why: honesty.
